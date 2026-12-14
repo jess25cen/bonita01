@@ -1,0 +1,93 @@
+/* ==========================================================================
+   BONITA SHOP - VARIABLES DE PERSONALIZACIÓN (:root)
+   Modifica estos valores para ajustar colores, tipografías, bordes y espacios
+   en toda la tienda sin editar múltiples hojas de estilo.
+   ========================================================================== */
+
+:root {
+    /* --- Paleta Principal (Rosa, Blanco y Detalles Nude) --- */
+    --color-primary: #b81f5a;          /* Rosa intenso principal (barra superior, precios, botones) */
+    --color-primary-dark: #961647;     /* Rosa profundo (píldora activa menú, hover botones) */
+    --color-primary-soft: #c92c68;     /* Rosa medio (botón agregar al carrito) */
+
+    --color-pink-nav: #fad1e0;         /* Rosa pastel de la barra de navegación */
+    --color-pink-banner: #fbdbe7;      /* Rosa suave para banners promocionales */
+    --color-pink-blush: #fdf1f5;       /* Rosa empolvado muy claro (tarjetas de categoría) */
+    --color-pink-border: #f2d5e0;      /* Borde sutil rosado */
+
+    /* --- Detalles Nude y Neutros Cálidos --- */
+    --color-nude-bg: #faf5f2;          /* Fondo crema/nude minimalista */
+    --color-nude-soft: #f3e7e0;        /* Superficie nude delicada (etiquetas, detalles) */
+    --color-nude-accent: #c89f8d;      /* Acento nude cálido */
+    --color-nude-border: #eadcd5;      /* Borde nude suave */
+
+    /* --- Superficies y Fondos --- */
+    --color-bg-body: #fffdfd;          /* Fondo general limpio */
+    --color-surface: #ffffff;          /* Blanco puro para tarjetas y cabecera */
+    --color-surface-alt: #fcf7f9;      /* Fondo alterno sutil */
+
+    /* --- Textos --- */
+    --color-text-main: #23181d;        /* Carbón cálido de alto contraste */
+    --color-text-secondary: #5c4b52;   /* Texto descriptivo secundario */
+    --color-text-muted: #8c7881;       /* Texto auxiliar / precios tachados */
+    --color-text-inverse: #ffffff;     /* Texto sobre fondos oscuros/rosa intenso */
+
+    /* --- Estados Semánticos --- */
+    --color-success: #2a8a5e;
+    --color-success-bg: #eaf7f0;
+    --color-danger: #c92a42;
+    --color-danger-bg: #fdecef;
+
+    /* --- Gradientes Suaves --- */
+    --gradient-hero: linear-gradient(115deg, #fce2ec 0%, #fff6f9 48%, #f8c6d8 100%);
+    --gradient-courses: linear-gradient(110deg, #fbd7e4 0%, #fcebf1 55%, #fad3e2 100%);
+
+    /* --- Tipografías --- */
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-serif: 'Playfair Display', Georgia, serif;
+    --font-script: 'Dancing Script', cursive;
+
+    /* --- Escala Tipográfica --- */
+    --text-xs: 0.75rem;      /* 12px */
+    --text-sm: 0.875rem;     /* 14px */
+    --text-base: 0.96875rem; /* 15.5px */
+    --text-md: 1.0625rem;    /* 17px */
+    --text-lg: 1.25rem;      /* 20px */
+    --text-xl: 1.5rem;       /* 24px */
+    --text-2xl: 1.875rem;    /* 30px */
+    --text-3xl: 2.35rem;     /* 37.6px */
+
+    /* --- Bordes y Radios --- */
+    --radius-xs: 6px;
+    --radius-sm: 10px;
+    --radius-md: 14px;
+    --radius-lg: 20px;
+    --radius-xl: 26px;
+    --radius-pill: 999px;
+
+    --border-subtle: 1px solid #f0e1e7;
+    --border-nude: 1px solid var(--color-nude-border);
+
+    /* --- Sombras Minimalistas --- */
+    --shadow-xs: 0 2px 6px rgba(130, 35, 72, 0.04);
+    --shadow-sm: 0 4px 14px rgba(130, 35, 72, 0.06);
+    --shadow-md: 0 10px 26px rgba(130, 35, 72, 0.09);
+
+    /* --- Dimensiones y Espaciados --- */
+    --container-max: 1280px;
+    --container-padding: 1.25rem;
+    --section-spacing: 2.75rem;
+
+    /* --- Sistema de Iconos Vectoriales (Bootstrap Icons) --- */
+    --icon-size-xs: 0.82rem;
+    --icon-size-sm: 1rem;
+    --icon-size-md: 1.22rem;
+    --icon-size-lg: 1.4rem;
+    --icon-size-xl: 1.6rem;
+    --icon-stroke: 0.15px;             /* Grosor óptico uniforme de trazo vectorial */
+    --icon-gap: 0.45rem;               /* Espaciado uniforme entre icono y texto */
+    --color-whatsapp: #1fa855;
+
+    /* --- Transición Suave --- */
+    --transition-fast: 0.18s ease;
+}
